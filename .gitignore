@@ -1,0 +1,21 @@
+.vscode
+.claude
+.agent
+
+*.bin
+*.o
+*.elf
+*.hex
+*.log
+*.tmp
+*.cache
+*.bak
+*.swp
+*.DS_Store
+
+# Ignore Python bytecode files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd   
+
